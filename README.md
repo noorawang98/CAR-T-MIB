@@ -25,6 +25,23 @@ python run_analysis.py analysis/06_spatial_neighbourhood/perivascular_permutatio
 
 Project data are not redistributed. The second archive supplied spatial CNV/region generation and `common.py`;.
 
+
+## Processed Data
+
+The processed data were derived from mouse tumors following treatment with mCherry-labeled CD19 CAR-T cells, including:
+
+- `normalized matrix for mouse scRNA.zip`: Normalized scRNA-seq expression matrix (Singleron platform).
+- `mouseST_7sections_counts.h5ad`: Spatial transcriptomics data from seven mouse tumor sections (BMKS1000 chips, level 13).
+- `CAR+ Spots matrix in post-treament mice tumor sections.zip`: Spatial expression matrix of CAR+ spots in post-treatment mouse tumor sections (BMKS1000 chips, level 13).
+
+Associated metadata include cell type annotations, spatial region annotations, experimental group assignments, and Scissor-based stratification:
+
+- `scRNA_metadata.csv`: Metadata for the scRNA-seq dataset.
+- `metadata_CARpos_888.csv`: Metadata for CAR+ spatial spots. The column `GRPR_quad_M5` contains the CAR-T functional classification used in this study, where `GR` represents good-function CAR+ spots and `PR` represents poor-function CAR+ spots.
+
+Raw sequencing data have been deposited in the Genome Sequence Archive (GSA) under accession numbers **CRA024264** and **CRA024266**.
+
+The associated analysis code is available at https://github.com/noorawang98/CAR-T-MIB.
 ## Provenance and scope
 
 - [Methods/code alignment](docs/METHOD_ALIGNMENT.md): differences that cannot be resolved by reorganizing code.
