@@ -28,7 +28,8 @@ Project data are not redistributed. The second archive supplied spatial CNV/regi
 
 ## Processed Data
 
-The processed data were derived from mouse tumors following treatment with mCherry-labeled CD19 CAR-T cells, including:
+The processed data is available at [ZendoDOI:10.5281/zenodo.24997280](https://zenodo.org/records/24997281)
+They were derived from mouse tumors following treatment with mCherry-labeled CD19 CAR-T cells, including:
 
 - `normalized matrix for mouse scRNA.zip`: Normalized scRNA-seq expression matrix (Singleron platform).
 - `mouseST_7sections_counts.h5ad`: Spatial transcriptomics data from seven mouse tumor sections (BMKS1000 chips, level 13).
